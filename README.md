@@ -108,9 +108,48 @@ ML project predicting student course completion from engagement data (~9K rows).
 
 ## 🎓 Certifications
 
-![Azure](https://img.shields.io/badge/-Azure_Fundamentals-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes_%26_OpenShift_(IBM)-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
-![GenAI](https://img.shields.io/badge/-GenAI_Foundations_(IBM)-054ADA?style=flat-square&logo=ibm&logoColor=white)
+<details open>
+<summary><b>🤖 Artificial Intelligence & Machine Learning</b></summary>
+<br>
+
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- Oracle Fusion AI Agent Studio Certified Foundations Associate
+- Generative AI Foundations — IBM SkillsBuild
+- Ethical AI Principles and Practices — IBM SkillsBuild
+- Conversational AI and Chatbot Development — IBM SkillsBuild
+
+</details>
+
+<details>
+<summary><b>📊 Data Science & Analytics</b></summary>
+<br>
+
+- Python for Data Science, AI & Development — IBM
+- Data Analytics Essentials — Cisco Networking Academy
+- Data Analytics Job Simulation — Deloitte Virtual Experience Program
+
+</details>
+
+<details>
+<summary><b>🔐 Cybersecurity</b></summary>
+<br>
+
+- Cybersecurity Essentials — Cisco Networking Academy
+- Cyber Job Simulation — Deloitte Virtual Experience Program
+
+</details>
+
+<details>
+<summary><b>☁️ Cloud Computing & DevOps</b></summary>
+<br>
+
+- Introduction to Kubernetes, Containers, and OpenShift — IBM/Coursera
+
+</details>
+
+<br>
+
+[![View Certifications](https://img.shields.io/badge/View_All_Certifications-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Just-hari/Certifications)
 
 🏆 Hackathon Participant — Lincoln Financial Group (2026)
 
