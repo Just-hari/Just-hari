@@ -1,29 +1,118 @@
-Hi, I'm Hari 👋
+<div align="center">
 
-Software engineer and CS graduate student building full-stack applications, REST APIs, and AI-powered systems with LangChain, LangGraph, and RAG. I like working across the whole stack — from SQL schema design to backend services — with a security-minded approach to how I write code.
+# Hi there, I'm Hari 👋
 
-📍 Greensboro, NC | 🎓 M.S. Computer Science, NC A&T State University (Dec 2026)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+CS+Grad+Student;Building+with+LangChain+%2B+LangGraph+%2B+RAG;Full-Stack+Dev+%7C+Security-Minded+Coder" alt="Typing SVG" />
 
-What I'm doing now
+📍 Greensboro, NC &nbsp;|&nbsp; 🎓 M.S. Computer Science, NC A&T State University (Dec 2026)
 
-I'm an Application Developer & Data Engineer at North Carolina A&T State University, building internal applications and data pipelines used across university-wide operations and reporting. Before this, I was a Graduate Assistant in the CS department, where I built automated reporting workflows that cut grading time from 10–20 hours down to 60–120 minutes.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hariprasad-pulibandla)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hari1475037@gmail.com)
 
-Featured projects
+</div>
 
-AI Customer-Support Agent — A LangGraph agent that routes queries to web search, RAG, tools, or a direct LLM reply. Built a RAG pipeline with Chroma and local ONNX MiniLM embeddings, automated ticket triage with a Pydantic schema, and exposed 5 tools through an MCP server. Deployed with FastAPI on Render. Python · LangChain · LangGraph · Google Gemini · Chroma · FastAPI · MCP
+<br>
 
-Secure File Upload System with JWT Authentication — Full authentication system (registration, login, session handling) with duplicate-user detection and role-based access control, so only authenticated users can upload or access files. Node.js/Python · JWT · SQL
+## 🚀 What I'm doing now
 
-Cloud-Based Financial Data & Workflow Application — Full-stack app with a TypeScript frontend and a C# REST API backend for transactional and operational data processing, with SQL schemas designed to support core business workflows. TypeScript · C# · REST API · SQL
+I'm an **Application Developer & Data Engineer** at North Carolina A&T State University, building internal applications and data pipelines used across university-wide operations and reporting.
 
-Skills
+Before this, I was a **Graduate Assistant** in the CS department, where I built automated reporting workflows that cut grading time from **10–20 hours down to 60–120 minutes**. ⚡
 
-Languages: Python, Java, JavaScript, TypeScript, C#, SQL, HTML/CSS Backend & APIs: REST API design, JWT Auth, API Security, Session Management, Input Validation Databases: MySQL, SQL Server, Schema Design, Data Modeling AI/LLM Engineering: LangChain, LangGraph, RAG, Chroma, Google Gemini API, MCP, Pydantic, Prompt Engineering Data & ML: Pandas, NumPy, EDA, Feature Engineering, Matplotlib, Power BI Tools & DevOps: Git, Docker, Jenkins, CI/CD basics, Kubernetes fundamentals Security: Burp Suite, OWASP Top 10, SQL Injection Prevention, Threat Modeling Basics
+<br>
 
-Certifications
+## 🛠️ Featured Projects
 
-Azure Fundamentals · Kubernetes & OpenShift (IBM) · Generative AI Foundations (IBM) · Hackathon Participant, Lincoln Financial Group (2026)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Let's connect
+### 🤖 [AI Customer-Support Agent](https://cloudly-agent.onrender.com)
+LangGraph agent routing queries to web search, RAG, tools, or a direct LLM reply. RAG pipeline built with Chroma + local ONNX MiniLM embeddings, automated ticket triage via Pydantic, 5 tools exposed through an MCP server.
 
-LinkedIn · hari1475037@gmail.com
+`Python` `LangChain` `LangGraph` `Gemini` `Chroma` `FastAPI` `MCP`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Secure File Upload System
+Full JWT authentication system — registration, login, session handling, duplicate-user detection, and role-based access control gating file uploads.
+
+`Node.js/Python` `JWT` `SQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 [Cloud-Based Financial Data & Workflow App](https://mcs.dinspire.in/login)
+Full-stack app: TypeScript frontend + C# REST API backend for transactional and operational data processing, with SQL schemas designed around core business workflows.
+
+`TypeScript` `C#` `REST API` `SQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 More on GitHub
+Check out my pinned repositories below for additional work, including data/ML notebooks and portfolio projects.
+
+[![View Repos](https://img.shields.io/badge/View_All_Repos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Just-hari?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 🧰 Tech Stack
+
+**Languages**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**AI / LLM Engineering**
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Data & ML**
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+
+**Tools & DevOps**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+**Security**
+![Burp Suite](https://img.shields.io/badge/-Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![OWASP](https://img.shields.io/badge/-OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white)
+
+<br>
+
+## 🎓 Certifications
+
+![Azure](https://img.shields.io/badge/-Azure_Fundamentals-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes_%26_OpenShift_(IBM)-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![GenAI](https://img.shields.io/badge/-GenAI_Foundations_(IBM)-054ADA?style=flat-square&logo=ibm&logoColor=white)
+
+🏆 Hackathon Participant — Lincoln Financial Group (2026)
+
+<br>
+
+<div align="center">
+
+### 📫 Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hariprasad-pulibandla)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hari1475037@gmail.com)
+
+</div>
