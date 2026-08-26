@@ -53,14 +53,22 @@ Full-stack app: TypeScript frontend + C# REST API backend for transactional and 
 </td>
 <td width="50%" valign="top">
 
-### 📊 More on GitHub
-Check out my pinned repositories below for additional work, including data/ML notebooks and portfolio projects.
+### 🎓 [Online Course Engagement Prediction](https://github.com/Just-hari/online_course_prediction)
+ML project predicting student course completion from engagement data (~9K rows). Full pipeline in a notebook — EDA, missing-value handling, feature engineering, outlier detection — comparing 7 classifiers (Random Forest won, selected via F1 score on imbalanced data) with an interactive Streamlit app for live predictions.
 
-[![View Repos](https://img.shields.io/badge/View_All_Repos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Just-hari?tab=repositories)
+`Python` `Pandas` `Scikit-learn` `XGBoost` `Streamlit`
 
 </td>
 </tr>
 </table>
+
+<br>
+
+<div align="center">
+
+[![View All Repos](https://img.shields.io/badge/View_All_Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Just-hari?tab=repositories)
+
+</div>
 
 <br>
 
