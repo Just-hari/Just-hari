@@ -110,8 +110,9 @@ ML project predicting student course completion from engagement data (~9K rows).
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Just-hari&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" height="165"/>
+<a href="https://github.com/Just-hari">
 <img src="https://streak-stats.demolab.com/?user=Just-hari&theme=dark&hide_border=false" alt="GitHub Streak" height="165"/>
+</a>
 
 </div>
 
