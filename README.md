@@ -1,21 +1,29 @@
-# 💫 About Me:
-Computer Science graduate student with experience in software development, database systems, workflow automation, machine learning, cybersecurity, and analytics-driven applications. Skilled in Python, SQL, Java, REST APIs, Power BI, Git, Docker, and cloud-based technologies with hands-on experience building full-stack applications, developing machine learning models, performing security testing, and designing data-driven solutions. Experienced in troubleshooting, debugging, data validation, API integration, and operational support with strong problem-solving, analytical, and cross-functional collaboration skills.
+Hi, I'm Hari 👋
 
+Software engineer and CS graduate student building full-stack applications, REST APIs, and AI-powered systems with LangChain, LangGraph, and RAG. I like working across the whole stack — from SQL schema design to backend services — with a security-minded approach to how I write code.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hariprasad-pulibandla) 
+📍 Greensboro, NC | 🎓 M.S. Computer Science, NC A&T State University (Dec 2026)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Just-hari&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Just-hari&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Just-hari&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+What I'm doing now
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Just-hari&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I'm an Application Developer & Data Engineer at North Carolina A&T State University, building internal applications and data pipelines used across university-wide operations and reporting. Before this, I was a Graduate Assistant in the CS department, where I built automated reporting workflows that cut grading time from 10–20 hours down to 60–120 minutes.
 
----
-[![](https://komarev.com/ghpvc/?username=Just-hari&icon=0&color=0)](https://visitcount.itsvg.in)
+Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+AI Customer-Support Agent — A LangGraph agent that routes queries to web search, RAG, tools, or a direct LLM reply. Built a RAG pipeline with Chroma and local ONNX MiniLM embeddings, automated ticket triage with a Pydantic schema, and exposed 5 tools through an MCP server. Deployed with FastAPI on Render. Python · LangChain · LangGraph · Google Gemini · Chroma · FastAPI · MCP
+
+Secure File Upload System with JWT Authentication — Full authentication system (registration, login, session handling) with duplicate-user detection and role-based access control, so only authenticated users can upload or access files. Node.js/Python · JWT · SQL
+
+Cloud-Based Financial Data & Workflow Application — Full-stack app with a TypeScript frontend and a C# REST API backend for transactional and operational data processing, with SQL schemas designed to support core business workflows. TypeScript · C# · REST API · SQL
+
+Skills
+
+Languages: Python, Java, JavaScript, TypeScript, C#, SQL, HTML/CSS Backend & APIs: REST API design, JWT Auth, API Security, Session Management, Input Validation Databases: MySQL, SQL Server, Schema Design, Data Modeling AI/LLM Engineering: LangChain, LangGraph, RAG, Chroma, Google Gemini API, MCP, Pydantic, Prompt Engineering Data & ML: Pandas, NumPy, EDA, Feature Engineering, Matplotlib, Power BI Tools & DevOps: Git, Docker, Jenkins, CI/CD basics, Kubernetes fundamentals Security: Burp Suite, OWASP Top 10, SQL Injection Prevention, Threat Modeling Basics
+
+Certifications
+
+Azure Fundamentals · Kubernetes & OpenShift (IBM) · Generative AI Foundations (IBM) · Hackathon Participant, Lincoln Financial Group (2026)
+
+Let's connect
+
+LinkedIn · hari1475037@gmail.com
